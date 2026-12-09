@@ -17,8 +17,8 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Clean build + audit gate
         run: ./ci/run-ci.sh
-      - name: Hashes
-        run: sha256sum -c SHA256SUMS --ignore-missing || true
+      - name: Transcript digests (informational, compared to frozen sandbox transcripts)
+        run: (cd transcripts && sha256sum -c ../TRANSCRIPTS.sha256 2>&1 | grep -v ': OK' || echo "all transcripts identical") | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

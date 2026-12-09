@@ -4,6 +4,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 ROOT=$PWD
+# Release-integrity gate (enforced, runs before anything is built): sources must match the frozen manifest.
+sha256sum -c SHA256SUMS --quiet
 # Runner home disk is small; use the big /mnt disk for Mathlib, its cache and all build output.
 WORK=${CI_WORK:-/mnt/ci-work}
 sudo mkdir -p "$WORK" && sudo chown "$USER" "$WORK"
