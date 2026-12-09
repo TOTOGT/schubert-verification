@@ -18,7 +18,9 @@ jobs:
       - name: Clean build + audit gate
         run: ./ci/run-ci.sh
       - name: Transcript digests (informational, compared to frozen sandbox transcripts)
-        run: (cd transcripts && sha256sum -c ../TRANSCRIPTS.sha256 2>&1 | grep -v ': OK' || echo "all transcripts identical") | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          cd transcripts
+          { sha256sum -c ../TRANSCRIPTS.sha256 2>&1 | grep -v ': OK$' || echo "all 58 transcripts identical to frozen sandbox transcripts"; } | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
