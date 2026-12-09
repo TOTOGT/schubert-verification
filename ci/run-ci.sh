@@ -15,7 +15,7 @@ cp ci/lakefile.lean ci/lake-manifest.json ci/lean-toolchain "$W"/
 ( cd "$W" && lake exe cache get && lake build Mathlib )
 export LEAN_PATH=$(cd "$W" && lake env printenv LEAN_PATH)
 export LEAN=$(cd "$W" && lake env which lean)
-./build.sh | tee ci-build.log
+bash ./build.sh | tee ci-build.log
 if grep -E 'rc=[1-9]' ci-build.log; then echo "FAIL: module error"; exit 1; fi
 # Gates on the audit transcript
 grep -q 'SUMMARY: v9 complete corpus 818 user declarations (802 in the LG modules, 16 in third-party IdealRows), 0 with non-standard axioms' transcripts/LGAuditCorpus.txt
