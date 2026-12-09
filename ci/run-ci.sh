@@ -4,8 +4,13 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 ROOT=$PWD
-export TMPDIR=/dev/shm
-W=$(mktemp -d)
+# Runner home disk is small; use the big /mnt disk for Mathlib, its cache and all build output.
+WORK=${CI_WORK:-/mnt/ci-work}
+sudo mkdir -p "$WORK" && sudo chown "$USER" "$WORK"
+export TMPDIR="$WORK/tmp"; mkdir -p "$TMPDIR"
+export MATHLIB_CACHE_DIR="$WORK/mathlib-cache"
+W="$WORK/mathlib-env"; mkdir -p "$W"
+df -h / /mnt
 cp ci/lakefile.lean ci/lake-manifest.json ci/lean-toolchain "$W"/
 ( cd "$W" && lake exe cache get && lake build Mathlib )
 export LEAN_PATH=$(cd "$W" && lake env printenv LEAN_PATH)
