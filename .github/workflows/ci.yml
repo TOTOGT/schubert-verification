@@ -21,6 +21,21 @@ jobs:
         run: |
           cd transcripts
           { sha256sum -c ../TRANSCRIPTS.sha256 2>&1 | grep -v ': OK$' || echo "all 58 transcripts identical to frozen sandbox transcripts"; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Evidence summary (printed from the CI-built transcripts)
+        if: always()
+        run: |
+          {
+            echo "## Evidence from this run's transcripts"
+            echo "commit: $GITHUB_SHA"
+            echo '### Integrity'; echo "SHA256SUMS: $(wc -l < SHA256SUMS) entries; verified at start of run-ci.sh (step fails otherwise)"
+            echo '### Audit'; grep -h 'SUMMARY' transcripts/LGAuditCorpus.txt || echo "NO SUMMARY LINE"
+            echo '### Module return codes'; grep -c 'rc=0' ci-build.log || true; grep -E 'rc=[1-9]' ci-build.log || echo "no nonzero rc"
+            echo '### Target closures and axioms'
+            for t in weightedIdConcrete algCharW_proved theorem11a_geom_only weighted_all_reduced_minrep geomIdW_satisfiable; do grep -A2 "TRANSITIVE project projClosure of DM3LG.$t:" transcripts/LGTargets.txt | tr '\n' ' '; echo; done
+            echo '### Statement lines'
+            grep -A6 '^=== DM3LG.theorem11a_geom_only' transcripts/LGTargets.txt | head -8
+            echo '### Sorry/axiom scan'; (grep -nE '\bsorry\b|^axiom ' lean/LG*.lean || echo "none")
+          } | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

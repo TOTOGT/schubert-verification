@@ -1,10 +1,6 @@
-# v9 freeze status (author-reported, not independently reviewed; no certification)
+# v9 freeze status (author-reported; not independently reviewed; no certification)
 
-Done in sandbox: full clean build (58 modules rc=0, ~14 min, built in RAM), complete-corpus audit
-(818 declarations, 0 non-standard axioms), LGTargets inspection (rc=0; transcripts/LGTargets.txt).
-Moved to CI: ci/run-ci.sh + .github/workflows/ci.yml rebuild everything against the pinned Mathlib.
-
-Still open: manuscript correspondence v9 section, Dan report, GPT verification package,
-SHA256SUMS regeneration (sandbox disk was full), item-6 hypothesis write-up.
-G1 (GeomIdW) remains a hypothesis; Theorem 1.1(b),(c), 1.3-1.5 and general Matsumoto are not formalized.
-No novelty claim over Littelmann theory; no completeness claim for the manuscript.
+Reproduced on CI: GitHub Actions run 48228936859 (commit 6fdbb68): 58 modules compile, audit gate (818 declarations, 0 non-standard axioms), integrity gate (SHA256SUMS), and all 58 transcripts identical to the frozen sandbox transcripts.
+Written since: CORRESPONDENCE.md v9 section, docs/HYPOTHESIS-AUDIT.md, docs/REPORT-FOR-DAN.md (draft, not sent), gpt-verification-package-v9/ (request, claim register, findings template; RUN-INDEPENDENT-CHECKS.sh is untested).
+Still open: independent review by GPT/Dan; (G1) remains a hypothesis; Theorem 1.1(b),(c), 1.3-1.5 and general Matsumoto not formalized.
+No novelty claim over classical Littelmann theory; no completeness claim for the manuscript. G1 and Matsumoto work is on hold.

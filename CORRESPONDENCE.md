@@ -75,3 +75,25 @@ the geometric identification H_κ(−1)=0 and the weighted character identity; (
 | Count identity | `AlgCharW`, `algCharW_of_weighted` | hypothesis; implied by WeightedIdConcrete |
 | (G1) H_κ(j) = dim H⁰(X_κ, L^j) = aug of Demazure character | `GeomIdW` | explicit classical dependency; H arbitrary function, NOT a constructed Hilbert polynomial |
 | Theorem 1.1(a) | `theorem11a_canonical` (canonical descent word, no Matsumoto), `theorem11a_split`, `theorem11a_of_classical_inputs` | conditional on AlgCharW + GeomIdW |
+
+## v9 milestone correspondence (2026-12-09) — WeightedIdConcrete proved
+Corpus: 58 compiled modules + 6 audit/inspection modules; 818 declarations audited (802 LG + 16 third-party IdealRows), 0 with non-standard axioms, no `axiom` declarations. Reproduced on GitHub Actions run 48228936859 (commit 6fdbb68): all 58 transcripts identical to the frozen sandbox transcripts. Lean 4.32.0, Mathlib v4.32.0 (rev 81a5d257). These are author-reported results until independently reviewed; nothing here is certification.
+
+| Manuscript | Lean (namespace DM3LG) | Status |
+|---|---|---|
+| Thm 1.1(a), weight-generating form for lambda = j·omega_m, j>=1, canonical descent word | `weightedIdConcrete : WeightedIdConcrete` (LGFinal/LGWeightId): `Dword L (eM (j•omegaC)) = wgfMaps j S0` for every `IsDescentWord S0 L` | PROVED, no hypotheses (binder: m only) |
+| Thm 1.1(a) algebraic count | `algCharW_proved : AlgCharW` (LGFinal): `aug (Dword L (eM (j•omegaC))) = Nat.card (IndPath j S0)` | PROVED |
+| Thm 1.1(a) full statement | `theorem11a_geom_only (H) (hG : GeomIdW H) ... : H S0 j = Nat.card (MonoParityMap j (Dg S0))` | CONDITIONAL on (G1) = `GeomIdW H` only |
+| Section 3 proof of Thm 1.1 from (G1)+(LS) | (LS) for lambda = j·omega_m is now the proved `weightedIdConcrete`; (G1) remains the hypothesis `GeomIdW` | (LS): PROVED in weighted form; (G1): NOT PROVED |
+| (G1) Demazure-module identity H_kappa(j) = aug(D_L e^{j omega}) | Prop `GeomIdW H` (LGCanonical), not proved (Mathlib has no Schubert varieties / Demazure's theorem) | OPEN, geometric |
+| Lemma 2.2 / 2.3 Demazure operators, rank one | `RankOne.D`, `RankOne.demazure_step_of_string_dichotomy`, `Dsimple`, `Dword` (LGDemazure) | PROVED (see DEMAZURE-BRIDGE.md) |
+| Prop 3.3 paths <-> maps | `indEquivMono`, `card_ind_eq` (LGLSEquiv), unchanged from v8 | PROVED |
+| Non-vacuity of (G1)'s statement | `geomIdW_satisfiable : exists H, GeomIdW H` (LGNonVacuity) | PROVED (shows the hypothesis is satisfiable, not that it is true of Schubert varieties) |
+
+### Canonical descent-word theorem vs general reduced-word independence
+* `IsDescentWord S0 L` (LGCanonical) means `wordAct L omegaC = signOfSet S0` and `length L = nu (signOfSet S0)`. The proved theorems quantify over ALL such L, not one chosen word.
+* `weighted_all_reduced_minrep` (LGNonVacuity) extends this to every reduced word of the minimal coset representative w (`IsMinRep w (signOfSet S0)`, `(csC m).IsReduced L`, `wordProd L = w`), using `isDescentWord_of_reduced`. This is independence over reduced words OF A MINIMAL COSET REPRESENTATIVE, obtained without Matsumoto's theorem.
+* General reduced-word independence for arbitrary Weyl group elements (Matsumoto / Tits) is NOT formalized here and is not claimed. See MATSUMOTO-ATTEMPT.md.
+
+### Not formalized (do not read the table as complete formalization of the manuscript)
+(G1); Thm 1.1(b),(c); Thms 1.3-1.5; general Matsumoto; Lemma 3.1(a) identification dim X_mu = ell(w_mu) (geometry); the labelling convention (part q <-> coordinate m-q; node i short iff i+1<m; long node i=m-1) is a formalization choice that should be checked against the manuscript's conventions; `ell` as Coxeter length of the minimal coset representative is a classical fact used, not proved here.
