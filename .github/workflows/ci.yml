@@ -17,10 +17,17 @@ jobs:
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Clean build + audit gate
         run: ./ci/run-ci.sh
-      - name: Transcript digests (informational, compared to frozen sandbox transcripts)
+      - name: Transcript digests (compared to frozen sandbox transcripts; fails on any difference)
         run: |
           cd transcripts
-          { sha256sum -c ../TRANSCRIPTS.sha256 2>&1 | grep -v ': OK$' || echo "all 58 transcripts identical to frozen sandbox transcripts"; } | tee -a "$GITHUB_STEP_SUMMARY"
+          total=$(wc -l < ../TRANSCRIPTS.sha256)
+          if sha256sum -c ../TRANSCRIPTS.sha256 > /tmp/digest.txt 2>&1; then
+            ok=$(grep -c ': OK$' /tmp/digest.txt)
+            [ "$ok" = "$total" ] && [ "$total" -gt 0 ] || { echo "digest check inconsistent: $ok OK of $total"; cat /tmp/digest.txt; exit 1; }
+            echo "all $ok of $total transcripts identical to frozen sandbox transcripts" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "TRANSCRIPT DIFFERENCES:" | tee -a "$GITHUB_STEP_SUMMARY"; grep -v ': OK$' /tmp/digest.txt | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
+          fi
       - name: Evidence summary (printed from the CI-built transcripts)
         if: always()
         run: |
