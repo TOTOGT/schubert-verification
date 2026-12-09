@@ -77,7 +77,7 @@ the geometric identification H_κ(−1)=0 and the weighted character identity; (
 | Theorem 1.1(a) | `theorem11a_canonical` (canonical descent word, no Matsumoto), `theorem11a_split`, `theorem11a_of_classical_inputs` | conditional on AlgCharW + GeomIdW |
 
 ## v9 milestone correspondence (2026-12-09) — WeightedIdConcrete proved
-Corpus: 58 compiled modules + 6 audit/inspection modules; 818 declarations audited (802 LG + 16 third-party IdealRows), 0 with non-standard axioms, no `axiom` declarations. Reproduced on GitHub Actions run 48228936859 (commit 6fdbb68): all 58 transcripts identical to the frozen sandbox transcripts. Lean 4.32.0, Mathlib v4.32.0 (rev 81a5d257). These are author-reported results until independently reviewed; nothing here is certification.
+Corpus: 53 compiled modules + 6 audit/inspection modules (59 transcripts); 818 declarations audited (802 LG + 16 third-party IdealRows), 0 with non-standard axioms, no `axiom` declarations. Reproduced on GitHub Actions run 48228936859 (commit 6fdbb68): all 59 transcripts identical to the frozen sandbox transcripts. Lean 4.32.0, Mathlib v4.32.0 (rev 81a5d257). These are author-reported results until independently reviewed; nothing here is certification.
 
 | Manuscript | Lean (namespace DM3LG) | Status |
 |---|---|---|

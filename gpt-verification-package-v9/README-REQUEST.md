@@ -7,7 +7,7 @@ GitHub repo TOTOGT/schubert-verification (made public by Pablo on 2026-12-09; wa
 
 ## Tasks
 1. Integrity: sha256sum -c SHA256SUMS passes at the anchored commit; TRANSCRIPTS.sha256 compared to CI artifact.
-2. Compilation and audit: all 58 modules compile; transcripts/LGAuditCorpus.txt reports 818 declarations, 0 non-standard axioms; no `axiom` or `sorry` in lean/LG*.lean.
+2. Compilation and audit: all 53 modules compile and the 6 audit/inspection modules run (59 transcripts); transcripts/LGAuditCorpus.txt reports 818 declarations, 0 non-standard axioms; no `axiom` or `sorry` in lean/LG*.lean.
 3. Statement fidelity: read exact statements in transcripts/LGTargets.txt for weightedIdConcrete, algCharW_proved, theorem11a_geom_only, weighted_all_reduced_minrep, geomIdW_satisfiable. Do they express the claims in CORRESPONDENCE.md (v9 section)? Check the definitions of IsDescentWord, AlgCharW, GeomIdW, WeightedIdConcrete (LGCanonical.lean, LGWeightId.lean).
 4. Hidden hypotheses: follow docs/HYPOTHESIS-AUDIT.md; confirm no character identity, admissibility preservation or string dichotomy is assumed (inspect the StrFam fields and their instances).
 5. Scope: confirm the repo does not claim complete formalization (G1 is a hypothesis), does not claim novelty over classical Littelmann theory, and distinguishes the canonical descent-word theorem from general Matsumoto.

@@ -16,6 +16,7 @@ jobs:
           ./elan-init -y --default-toolchain "$(cat lean-toolchain)"
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Clean build + audit gate
+        id: build
         run: ./ci/run-ci.sh
       - name: Transcript digests (compared to frozen sandbox transcripts; fails on any difference)
         run: |
@@ -29,7 +30,7 @@ jobs:
             echo "TRANSCRIPT DIFFERENCES:" | tee -a "$GITHUB_STEP_SUMMARY"; grep -v ': OK$' /tmp/digest.txt | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
           fi
       - name: Evidence summary (printed from the CI-built transcripts)
-        if: always()
+        if: steps.build.outcome == 'success'
         run: |
           {
             echo "## Evidence from this run's transcripts"
