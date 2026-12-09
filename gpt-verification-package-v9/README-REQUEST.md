@@ -3,7 +3,7 @@ Role: GPT acts as independent reviewer. No certification is made by the author. 
 Digest anchor: the commit SHA and the SHA256SUMS digest must be supplied OUT-OF-BAND by Pablo (not taken from this repository). Verify the repo state against that anchor first.
 
 ## Environment
-GitHub private repo TOTOGT/schubert-verification (access granted by Pablo). Lean 4.32.0, Mathlib rev 81a5d257c8e410db227a6665ed08f64fea08e997. Heavy compilation: use the repo's CI (ci/run-ci.sh), not a local machine. If building anywhere, build on a large disk or RAM-disk (a full disk silently truncates .olean files and makes Lean segfault with an empty transcript).
+GitHub repo TOTOGT/schubert-verification (made public by Pablo on 2026-12-09; was private before). Lean 4.32.0, Mathlib rev 81a5d257c8e410db227a6665ed08f64fea08e997. Heavy compilation: use the repo's CI (ci/run-ci.sh), not a local machine. If building anywhere, build on a large disk or RAM-disk (a full disk silently truncates .olean files and makes Lean segfault with an empty transcript).
 
 ## Tasks
 1. Integrity: sha256sum -c SHA256SUMS passes at the anchored commit; TRANSCRIPTS.sha256 compared to CI artifact.
