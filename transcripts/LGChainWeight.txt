@@ -1,0 +1,15 @@
+LGChainWeight.lean:143:29: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hx, false_or, i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̵Fin.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'DM3LG.eCL_fCL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.fCL_eCL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.eCS_fCS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.fCS_eCS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.wtC_fCS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.wtC_fCL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.cC_wtC_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.cC_wtC_long' depends on axioms: [propext, Classical.choice, Quot.sound]

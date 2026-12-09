@@ -1,0 +1,2 @@
+'DM3LG.lemma32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.astep_iff_cov' depends on axioms: [propext, Classical.choice, Quot.sound]

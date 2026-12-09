@@ -1,0 +1,1 @@
+'DM3LG.theorem11a_of_classical_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

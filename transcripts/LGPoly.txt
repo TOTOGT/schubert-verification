@@ -1,0 +1,7 @@
+LGPoly.lean:116:17: warning: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [neg_n̵e̵g̵,̵ ̵n̵e̵g̵_̵smul, sub_neg_eq_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

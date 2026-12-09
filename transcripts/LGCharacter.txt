@@ -1,0 +1,2 @@
+'DM3LG.theorem11a_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.aug_wgf' depends on axioms: [propext, Classical.choice, Quot.sound]

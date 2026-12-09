@@ -1,0 +1,2 @@
+LGPolyBridge.lean:21:63: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+LGPolyBridge.lean:49:15: warning: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead

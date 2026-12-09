@@ -1,0 +1,2 @@
+'DM3LG.adm_fCL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.adm_eCL' depends on axioms: [propext, Classical.choice, Quot.sound]

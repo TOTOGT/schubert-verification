@@ -1,0 +1,2 @@
+'DM3LG.theorem11a_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.exists_descentWord' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+LGPathBijection.lean:112:66: warning: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LGPathBijection.lean:165:0: warning: automatically included section variable(s) unused in theorem `DM3LG.mem_cutVals`:
+  [PartialOrder P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PartialOrder P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DM3LG.cut_value_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.LSPath.depth_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.LSPath.depth_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.depth_ofMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.ofMap_toMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.pathEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.card_paths_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.pathEquivMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.parityMap_zero_unique' depends on axioms: [propext, Quot.sound]
+'DM3LG.lsPath_zero_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.edge_const_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.edge_const_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.edge_const_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.edge_empty_poset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.flipEquiv' depends on axioms: [propext, Quot.sound]

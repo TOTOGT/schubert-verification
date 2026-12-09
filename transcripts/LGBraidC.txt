@@ -1,0 +1,28 @@
+LGBraidC.lean:63:25: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne, h2̵,̵ ̵h̵ne', hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraidC.lean:63:29: warning: This simp argument is unused:
+  hne'
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne, h2, hn̵e̵'̵,̵ ̵h̵v]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraidC.lean:89:26: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne2, h2̵,̵ ̵h̵ne', hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraidC.lean:89:30: warning: This simp argument is unused:
+  hne'
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne2, h2, hn̵e̵'̵,̵ ̵h̵v]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

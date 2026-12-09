@@ -1,0 +1,21 @@
+LGDemazure.lean:55:48: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGDemazure.lean:159:25: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [map_smul, s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵ ̵mul_smul_comm, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGDemazure.lean:160:20: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [smul_sub,̵ ̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

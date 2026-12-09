@@ -1,0 +1,9 @@
+LGStringDefect.lean:28:38: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Nat.add_sub_cancel_left,̵ ̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'DM3LG.RankOne.demazure_step_of_string_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.RankOne.sA_strChar' depends on axioms: [propext, Classical.choice, Quot.sound]

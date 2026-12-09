@@ -1,0 +1,2 @@
+'DM3LG.dichotomy_of_first_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.string_family_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]

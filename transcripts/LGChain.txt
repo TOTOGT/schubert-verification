@@ -1,0 +1,7 @@
+LGChain.lean:186:5: warning: Variable name `hκ1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DM3LG.adm_fCS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.adm_eCS' depends on axioms: [propext, Classical.choice, Quot.sound]

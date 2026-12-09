@@ -1,0 +1,4 @@
+'DM3LG.geomIdW_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.isDescentWord_of_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.weighted_all_reduced_minrep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.weighted_reduced_words_agree' depends on axioms: [propext, Classical.choice, Quot.sound]

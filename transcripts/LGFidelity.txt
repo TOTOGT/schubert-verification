@@ -1,0 +1,5 @@
+'DM3LG.castWt_signOfSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.ell_ofSet_eq_nu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.pair_msRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.rootVec_msRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.castWt_sL' depends on axioms: [propext, Classical.choice, Quot.sound]

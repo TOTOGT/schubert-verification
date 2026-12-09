@@ -1,0 +1,49 @@
+LGBraidField.lean:17:5: warning: Variable name `hs2` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LGBraidField.lean:17:30: warning: Variable name `ht2` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LGBraidField.lean:18:5: warning: Variable name `hsp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LGBraidField.lean:18:55: warning: Variable name `htq` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LGBraidField.lean:33:50: warning: This simp argument is unused:
+  hsp
+
+Hint: Omit it from the simp argument list.
+  simp only [map_sub, map_mul, map_div₀, map_one, hsp̵,̵ ̵h̵s̵q, htp, htq, hst, map_inv₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraidField.lean:33:65: warning: This simp argument is unused:
+  htq
+
+Hint: Omit it from the simp argument list.
+  simp only [map_sub, map_mul, map_div₀, map_one, hsp, hsq, htp, ht̵q̵,̵ ̵h̵st, map_inv₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraidField.lean:33:75: warning: This simp argument is unused:
+  map_inv₀
+
+Hint: Omit it from the simp argument list.
+  simp only [map_sub, map_mul, map_div₀, map_one, hsp, hsq, htp, htq, hst,̵ ̵m̵a̵p̵_̵i̵n̵v̵₀̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraidField.lean:105:122: warning: This simp argument is unused:
+  r5
+
+Hint: Omit it from the simp argument list.
+  simp only [map_sub, map_mul, map_div₀, map_one, hsp, hsq, htp, htq, hs2, ht2, hstst, map_pow,
+  ̲  ̲ ̲ ̲map_inv₀, r1, r2, r3, r4, r5̵,̵ ̵r̵6, r7]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

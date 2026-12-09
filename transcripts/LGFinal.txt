@@ -1,0 +1,2 @@
+'DM3LG.algCharW_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.theorem11a_geom_only' depends on axioms: [propext, Classical.choice, Quot.sound]

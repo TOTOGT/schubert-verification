@@ -1,0 +1,26 @@
+LGTypeC.lean:180:83: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LGTypeC.lean:185:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LGTypeC.lean:180:83: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LGTypeC.lean:185:84: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LGTypeC.lean:362:36: warning: This simp argument is unused:
+  hne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [ht, h1,̵ ̵h̵n̵e̵.̵s̵y̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGTypeC.lean:373:34: warning: This simp argument is unused:
+  hne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [ht, h1,̵ ̵h̵n̵e̵.̵s̵y̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

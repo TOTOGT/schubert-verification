@@ -1,0 +1,9 @@
+LGLSEquiv.lean:43:73: warning: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DM3LG.indEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.indEquivMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.card_ind_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.IndPath.toLS' depends on axioms: [propext, Classical.choice, Quot.sound]

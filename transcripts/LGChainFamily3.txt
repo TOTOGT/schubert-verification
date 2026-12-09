@@ -1,0 +1,7 @@
+LGChainFamily3.lean:35:36: warning: This simp argument is unused:
+  Finset.sum_attach
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.univ_eq_attach,̵ ̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵a̵t̵t̵a̵c̵h̵] at key
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

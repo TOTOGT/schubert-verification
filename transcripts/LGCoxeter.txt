@@ -1,0 +1,7 @@
+LGCoxeter.lean:153:25: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne,̵ ̵h̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

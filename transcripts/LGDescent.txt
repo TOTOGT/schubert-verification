@@ -1,0 +1,21 @@
+LGDescent.lean:77:30: warning: This simp argument is unused:
+  hj2
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne, hi1, hj̵2̵,̵ ̵h̵m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGDescent.lean:77:35: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [alphaC, hne, hi1, hj2,̵ ̵h̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGDescent.lean:130:37: warning: This simp argument is unused:
+  hne.symm
+
+Hint: Omit it from the simp argument list.
+  simp [hi1, hj,̵ ̵h̵n̵e̵.̵s̵y̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

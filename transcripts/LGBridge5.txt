@@ -1,0 +1,4 @@
+LGBridge5.lean:73:28: warning: 'change x.1.2 < x.1.1 + rowLen (Sv v) x.1.1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'DM3LG.chainOf_surj' depends on axioms: [propext, Classical.choice, Quot.sound]

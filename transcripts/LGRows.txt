@@ -1,0 +1,13 @@
+LGRows.lean:242:80: warning: Variable name `hzS` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LGRows.lean:243:5: warning: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DM3LG.lemma31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.bru_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.add_box' depends on axioms: [propext, Classical.choice, Quot.sound]

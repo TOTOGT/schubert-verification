@@ -1,0 +1,4 @@
+LGBridge8.lean:32:6: warning: Try this: intro _ t
+LGBridge8.lean:33:6: warning: Try this: intro v _ t
+'DM3LG.descent_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.weightedIdConcrete' depends on axioms: [propext, Classical.choice, Quot.sound]

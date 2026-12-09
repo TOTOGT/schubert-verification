@@ -1,0 +1,42 @@
+LGBraid.lean:90:8: warning: This simp argument is unused:
+  neg_smul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵n̵e̵g̵_̵s̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraid.lean:97:53: warning: This simp argument is unused:
+  R1.h
+
+Hint: Omit it from the simp argument list.
+  simp only [sL_apply, map_sub, map_zsmul, h12, h21, R1̵.̵h̵,̵ ̵R̵2.h, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraid.lean:97:59: warning: This simp argument is unused:
+  R2.h
+
+Hint: Omit it from the simp argument list.
+  simp only [sL_apply, map_sub, map_zsmul, h12, h21, R1.h, R̵2̵.̵h̵,̵ ̵smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraid.lean:97:65: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [sL_apply, map_sub, map_zsmul, h12, h21, R1.h, R2.h,̵ ̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraid.lean:102:65: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [sL_apply, map_sub, map_zsmul, h12, h21, R1.h, R2.h,̵ ̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LGBraid.lean:107:65: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [sL_apply, map_sub, map_zsmul, h12, h21, R1.h, R2.h,̵ ̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

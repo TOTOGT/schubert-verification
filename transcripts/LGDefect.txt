@@ -1,0 +1,4 @@
+'DM3LG.defect_eq_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.defect_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.charDefect_eq_zero_iff_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.demazure_step_of_involution' depends on axioms: [propext, Classical.choice, Quot.sound]

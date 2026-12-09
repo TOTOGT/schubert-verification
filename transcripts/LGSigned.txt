@@ -1,0 +1,34 @@
+LGSigned.lean:38:0: warning: automatically included section variable(s) unused in theorem `DM3LG.SignedContribs.flux_eq_card`:
+  [AddCommGroup Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LGSigned.lean:50:0: warning: automatically included section variable(s) unused in theorem `DM3LG.SignedContribs.coeff_residual`:
+  [AddCommGroup Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LGSigned.lean:77:0: warning: automatically included section variable(s) unused in theorem `DM3LG.SignedContribs.net_eq`:
+  [AddCommGroup Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LGSigned.lean:112:0: warning: automatically included section variable(s) unused in theorem `DM3LG.SignedContribs.fibre_card`:
+  [AddCommGroup Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LGSigned.lean:177:0: warning: automatically included section variable(s) unused in theorem `DM3LG.SignedContribs.hasInvolution_of_paired`:
+  [AddCommGroup Λ]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Λ] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DM3LG.SignedContribs.residual_eq_zero_iff_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.SignedContribs.residual_eq_zero_of_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DM3LG.SignedContribs.hasInvolution_of_paired' depends on axioms: [propext, Quot.sound]
